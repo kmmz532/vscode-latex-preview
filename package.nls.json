@@ -1,5 +1,5 @@
 {
-  "extension.description": "Lightweight LaTeX preview that also works in VSCode for the Web",
+  "extension.description": "Lightweight LaTeX preview that also works in VSCode for Web",
   "command.openPreview": "Open Preview",
   "command.openPreviewToSide": "Open Preview to the Side",
   "command.openSettings": "Open Settings",

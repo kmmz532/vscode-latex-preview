@@ -10,7 +10,7 @@ How to build Simple LaTeX Preview, and how it works inside. (日本語版: [READ
 npm install
 npm run compile-web      # development build (dist/web)
 npm run watch-web        # rebuild on change
-npm run run-in-browser   # start VS Code for the Web with sample/ opened
+npm run run-in-browser   # start VSCode for Web with sample/ opened
 npm test                 # golden tests for the renderer (npm test -- --update rewrites the expected files)
 ```
 

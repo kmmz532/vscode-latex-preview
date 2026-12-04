@@ -2,7 +2,7 @@
 English | [日本語](README.ja.md)
 
 A lightweight LaTeX preview for VS Code.<br />
-Unlike other LaTeX extensions, it also works in VS Code for the Web (vscode.dev / github.dev). No TeX installation is required.
+Unlike other LaTeX extensions, it also works in VSCode for Web (vscode.dev / github.dev). No TeX installation is required.
 
 - https://marketplace.visualstudio.com/items?itemName=kmmz1127.simple-latex-preview
 - https://open-vsx.org/extension/kmmz1127/simple-latex-preview
